@@ -58,4 +58,6 @@ Students must answer:
 **GDRIVE Trained Model**
 (https://colab.research.google.com/drive/1WTQ4vua7DUNP5sp4k2fW4zylYeWg1sey?usp=sharing)
 
+**PPT** 
+https://drive.google.com/file/d/1X3GGNkI6jNPhrjtRDEkYq6rsB8hSDYyL/view?usp=sharing
 
