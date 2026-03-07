@@ -22,3 +22,40 @@ Students must answer the following:
 - Suggest a real-world application for your trained model. **Answer : An Application that detects rootcrops that are edible**
 - How can this system be integrated into a mobile or web application? **Answer: Via using web development software**
 
+----
+
+**Guide Questions (Student Explanation & Reflection)**
+
+Students must answer:
+---
+
+**Visualization & Overfitting**
+
+- What signs indicated overfitting in your first model? **answer: its shows the training and validation accuracy goes up in reasonable percentage**
+- How did data augmentation affect validation accuracy? **answer: It affects quite significantly it increase the validity of data in the model**
+
+**Model Improvement**
+- What is the purpose of dropout layers? **answer: Dropout layers randomly deactivate some neurons during training to prevent overfitting and help the model learn more general features.**
+- Why does data augmentation improve generalization? **answer:Data augmentation creates varied versions of training images (rotate, flip, zoom), which helps the model learn patterns from more diverse data and perform better on unseen images.**
+
+**Performance Comparison**
+
+- Compare accuracy before and after improvements.
+**Accuracy increases after improvements because techniques like dropout and data augmentation reduce overfitting and help the model learn more reliable patterns.**
+
+- Which technique contributed most to improvement?
+**Data augmentation usually contributes the most because it effectively increases dataset diversity, improving model generalization.**
+
+
+**Deployment & Application**
+
+- Why is saving the model important?
+**Saving the model allows it to be reused later for predictions without retraining, saving time and computational resources.**
+
+- How can this model be deployed in a real-world system?
+**The model can be deployed through a web or mobile application API where users upload an image, the server processes it with the trained model, and returns the prediction result.**
+
+**GDRIVE Trained Model**
+(https://colab.research.google.com/drive/1WTQ4vua7DUNP5sp4k2fW4zylYeWg1sey?usp=sharing)
+
+
